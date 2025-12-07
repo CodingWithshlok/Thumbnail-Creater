@@ -1,0 +1,5 @@
+{
+  "name": "AI Thumbnails Maker",
+  "description": "Generate professional, scroll-stopping YouTube thumbnails from a title and a headshot using Gemini AI.",
+  "requestFramePermissions": []
+}
